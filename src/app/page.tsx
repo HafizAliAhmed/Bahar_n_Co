@@ -5,6 +5,7 @@ import Hero from "@/components/Hero";
 
 import NewArrival from "@/components/NewArrival";
 import Winter from "@/components/Winter"
+import Blog from "./Blog/Blog";
 
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
     <NewArrival/>
     <Grid/>
     <Winter/>
+    <Blog/>
     
   
    

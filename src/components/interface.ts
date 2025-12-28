@@ -22,3 +22,12 @@ export interface fullProduct {
   name:string,
   description:string;
 }
+
+
+export interface simplifiedBlog {
+  _id:string;
+  images:any;
+  name:string,
+  description:string;
+  slug:string;
+}

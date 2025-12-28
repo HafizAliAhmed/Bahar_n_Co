@@ -10,7 +10,7 @@ const Navbar = () => {
     <div className="hidden lg:block bg-gray-50">
       <div className="container mx-auto">
         <div className="flex justify-center gap-10 font-extrabold py-2 text-gray-800 text-xs">
-          <Link className="navbar__link relative" href={"/"}>HOME</Link>
+          <Link className="navbar__link relative" href="/">HOME</Link>
 
           {/* New Arrivals Link with Hover Dropdown */}
           <div
@@ -82,7 +82,7 @@ const Navbar = () => {
           <Link className="navbar__link relative" href={"#"}>WINTER</Link>
           <Link className="navbar__link relative" href={"#"}>LOUNGE WEAR</Link>
           <Link className="navbar__link relative" href={"#"}>ACCESSORIES</Link>
-          <Link className="navbar__link relative" href={"#"}>BLOG</Link>
+          <Link className="navbar__link relative" href="/id">BLOG</Link>
         </div>
       </div>
     </div>
